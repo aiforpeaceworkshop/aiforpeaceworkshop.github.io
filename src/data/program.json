@@ -16,24 +16,18 @@
     "slots": [
       {
         "time": "08:45–09:10",
-        "label": "Keynote 1",
-        "details": [
-          "Verity Coyle"
-        ]
+        "label": "Keynote",
+        "speaker": "Verity Coyle"
       },
       {
         "time": "09:10–09:35",
-        "label": "Keynote 2",
-        "details": [
-          "Sophia Goodfriend"
-        ]
+        "label": "Keynote",
+        "speaker": "Sophia Goodfriend"
       },
       {
         "time": "09:35–10:00",
-        "label": "Keynote 3",
-        "details": [
-          "Vikram Subramanian"
-        ]
+        "label": "Keynote",
+        "speaker": "Vikram Subramanian"
       },
       {
         "time": "10:00–10:30",
@@ -57,10 +51,8 @@
     "slots": [
       {
         "time": "10:45–11:10",
-        "label": "Keynote 4",
-        "details": [
-          "Juan Carlos De Martin"
-        ]
+        "label": "Keynote",
+        "speaker": "Juan Carlos De Martin"
       },
       {
         "time": "11:10–12:05",
@@ -91,10 +83,8 @@
     "slots": [
       {
         "time": "14:00–14:25",
-        "label": "Keynote 5",
-        "details": [
-          "Joseph Redmon"
-        ]
+        "label": "Keynote",
+        "speaker": "Joseph Redmon"
       },
       {
         "time": "14:25–16:00",
@@ -126,16 +116,14 @@
       {
         "time": "17:20–17:45",
         "label": "Keynote",
-        "details": [
-          "Branka Marijan (online)"
-        ]
+        "speaker": "Branka Marijan",
+        "online": true
       },
       {
         "time": "17:45–18:20",
         "label": "Keynote",
-        "details": [
-          "Lucy Suchman (online)"
-        ]
+        "speaker": "Lucy Suchman",
+        "online": true
       },
       {
         "time": "18:20–18:30",

@@ -1,6 +1,63 @@
 import program from "@/data/program.json";
-import { NEURIPS_SPEAKERS } from "@/data/site";
+import { ACCEPTED_TALKS, NEURIPS_SPEAKERS, ORGANIZERS } from "@/data/site";
 import { ChevronDown } from "lucide-react";
+
+type ProgramSlot = {
+  time: string;
+  label: string;
+  speaker?: string;
+  online?: boolean;
+  title?: string;
+  papers?: string[];
+  panelists?: string[];
+  moderator?: string;
+};
+
+const affiliations = new Map([...NEURIPS_SPEAKERS, ...ORGANIZERS].map(p => [p.name, p.affil]));
+const authors = new Map(ACCEPTED_TALKS.map(talk => [talk.title, talk.authors]));
+const formatClass = "font-mono text-xs uppercase tracking-wider text-muted-foreground";
+const titleClass = "mt-1 text-xl font-bold leading-tight";
+const creditClass = "mt-1 text-sm text-muted-foreground";
+
+function SlotContent({ slot }: { slot: ProgramSlot }) {
+  if (slot.panelists) {
+    return (
+      <>
+        <p className={formatClass}>{slot.label}</p>
+        <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+          {slot.panelists.map(name => (
+            <li key={name}>
+              <p className="font-bold">{name}</p>
+              <p className={creditClass}>{affiliations.get(name)}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm">Moderated by <strong>{slot.moderator}</strong> · {affiliations.get(slot.moderator!)}</p>
+      </>
+    );
+  }
+
+  const headline = slot.speaker ?? slot.title;
+  if (!headline) return <strong>{slot.label}</strong>;
+
+  return (
+    <>
+      <p className={formatClass}>{slot.label}{slot.online && " · Online"}</p>
+      <p className={titleClass}>{headline}</p>
+      {slot.speaker && <p className={creditClass}>{affiliations.get(slot.speaker)}</p>}
+      {slot.papers && (
+        <ul className="mt-3 space-y-3 border-l border-line pl-4">
+          {slot.papers.map(paper => (
+            <li key={paper}>
+              <p className="font-semibold leading-snug">{paper}</p>
+              <p className={creditClass}>{authors.get(paper)}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
 
 export function Program() {
   return (
@@ -24,29 +81,7 @@ export function Program() {
                     <div key={slot.time} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[8rem_1fr] sm:gap-5">
                       <dt className="whitespace-nowrap font-mono text-sm tabular-nums text-muted-foreground">{slot.time}</dt>
                       <dd className="min-w-0 max-w-prose">
-                        {slot.details === undefined ? (
-                          <>
-                            <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
-                              Keynote{"online" in slot && slot.online && " · Online"}
-                            </p>
-                            <p className="mt-1 text-xl font-bold leading-tight">{slot.speaker}</p>
-                            <p className="mt-1 text-sm text-muted-foreground">
-                              {NEURIPS_SPEAKERS.find(person => person.name === slot.speaker)?.affil}
-                            </p>
-                          </>
-                        ) : (
-                          <>
-                            <strong>{slot.label}</strong>
-                            {slot.label.startsWith("Orals") ? (
-                              <>
-                                <p>{slot.details[0]}</p>
-                                <ul className="mt-2 list-disc space-y-1 pl-5 text-muted-foreground">
-                                  {slot.details.slice(1).map(title => <li key={title}>{title}</li>)}
-                                </ul>
-                              </>
-                            ) : slot.details.map(detail => <p key={detail}>{detail}</p>)}
-                          </>
-                        )}
+                        <SlotContent slot={slot} />
                       </dd>
                     </div>
                   ))}

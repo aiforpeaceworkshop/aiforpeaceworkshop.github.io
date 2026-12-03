@@ -5,9 +5,7 @@
       {
         "time": "08:30–08:45",
         "label": "Welcome",
-        "details": [
-          "Noa Garcia"
-        ]
+        "speaker": "Noa Garcia"
       }
     ]
   },
@@ -31,18 +29,17 @@
       },
       {
         "time": "10:00–10:30",
-        "label": "Orals 1",
-        "details": [
-          "Ethical Governance, Resistance, and the Geopolitics of Dual-Use Tech",
-          "The Philosophical Grounds of a Duty, not just a Right, to Resist Injustice",
-          "Watching the Watched, Blinding the Watchers: Military-Origin Facial Recognition and the Erosion of Police Accountability in Brazil",
-          "Geopolitics of Niobium: The DR Congo in the Aerospace Era"
+        "label": "Oral presentations",
+        "title": "Ethical Governance, Resistance, and the Geopolitics of Dual-Use Tech",
+        "papers": [
+          "The Philosophical Grounds of a Duty, not just a Right, to Resist Injustice.",
+          "Watching the Watched, Blinding the Watchers: Military-Origin Facial Recognition and the Erosion of Police Accountability in Brazil.",
+          "Geopolitics of Niobium: The DR Congo in the Aerospace Era."
         ]
       },
       {
         "time": "10:30–10:45",
-        "label": "Coffee break",
-        "details": []
+        "label": "Coffee break"
       }
     ]
   },
@@ -56,25 +53,22 @@
       },
       {
         "time": "11:10–12:05",
-        "label": "Breakout session",
-        "details": [
-          "Moderator: Alexandra Volokhova"
-        ]
+        "label": "Breakout moderator",
+        "speaker": "Alexandra Volokhova"
       },
       {
         "time": "12:05–12:30",
-        "label": "Orals 2",
-        "details": [
-          "Human Rights, Atrocity Documentation, and IHL Protections",
-          "MAESTRO4IHL: A Threat Model Framework for Synthetic Media Harms to POW Protections under IHL",
-          "Safeguarding Testimony Archives: An Ethical Impact Assessment Framework with Preliminary Red Team Validation",
-          "From Human Rights Evidence to Responsible AI for Peace: Lessons from Conflict-Affected Yemen"
+        "label": "Oral presentations",
+        "title": "Human Rights, Atrocity Documentation, and IHL Protections",
+        "papers": [
+          "MAESTRO4IHL: A Threat Model Framework for Synthetic Media Harms to POW Protections under IHL.",
+          "Safeguarding Testimony Archives: An Ethical Impact Assessment Framework with Preliminary Red Team Validation.",
+          "From Human Rights Evidence to Responsible AI for Peace: Lessons from Conflict-Affected Yemen."
         ]
       },
       {
         "time": "12:30–14:00",
-        "label": "Lunch break",
-        "details": []
+        "label": "Lunch break"
       }
     ]
   },
@@ -89,15 +83,19 @@
       {
         "time": "14:25–16:00",
         "label": "Panel",
-        "details": [
-          "Speakers: Verity Coyle, Sophia Goodfriend, Vikram Subramanian, Juan Carlos De Martin, Joseph Redmon, Abeba Birhane",
-          "Moderator: Leonardo Impett"
-        ]
+        "panelists": [
+          "Verity Coyle",
+          "Sophia Goodfriend",
+          "Vikram Subramanian",
+          "Juan Carlos De Martin",
+          "Joseph Redmon",
+          "Abeba Birhane"
+        ],
+        "moderator": "Leonardo Impett"
       },
       {
         "time": "16:00–17:00",
-        "label": "Coffee break and poster session",
-        "details": []
+        "label": "Coffee break and poster session"
       }
     ]
   },
@@ -106,11 +104,11 @@
     "slots": [
       {
         "time": "17:00–17:20",
-        "label": "Orals 3",
-        "details": [
-          "Computational Modeling & Community Systems for Peacebuilding & Crisis Response",
-          "Complex Systems Modelling for Informing Peace-Building Efforts",
-          "Who Maps the Crisis? Community-Governed AI for Peacebuilding and Disaster Response"
+        "label": "Oral presentations",
+        "title": "Computational Modeling & Community Systems for Peacebuilding & Crisis Response",
+        "papers": [
+          "Complex systems modelling for informing peace-building efforts.",
+          "Who Maps the Crisis? Community-Governed AI for Peacebuilding and Disaster Response."
         ]
       },
       {
@@ -128,9 +126,7 @@
       {
         "time": "18:20–18:30",
         "label": "Closing remarks",
-        "details": [
-          "Leonardo Impett"
-        ]
+        "speaker": "Leonardo Impett"
       }
     ]
   }

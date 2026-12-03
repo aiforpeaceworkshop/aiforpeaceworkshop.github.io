@@ -32,8 +32,8 @@ export function Hero() {
                 {workshopStatus.heroActionLabel} <ArrowRight className="h-4 w-4" />
               </a>
             )}
-            <a href="#call" className="hero-text-link">
-              Read the call <ArrowRight className="h-4 w-4" />
+            <a href={workshopStatus.heroActionHref === "#schedule" ? "#accepted-talks" : "#call"} className="hero-text-link">
+              {workshopStatus.heroActionHref === "#schedule" ? "Talks & posters" : "Read the call"} <ArrowRight className="h-4 w-4" />
             </a>
           </div>
         </div>

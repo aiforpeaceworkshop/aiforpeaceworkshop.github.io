@@ -7,7 +7,7 @@ import { useTheme } from "@/hooks/useTheme";
 import { useWorkshopStatus } from "@/hooks/useWorkshopStatus";
 
 const linkClass =
-  "link-underline font-pixel text-[0.5rem] uppercase leading-relaxed text-muted-foreground transition-colors hover:text-foreground";
+  "link-underline whitespace-nowrap font-pixel text-[0.5rem] uppercase leading-relaxed text-muted-foreground transition-colors hover:text-foreground";
 
 function NavLink({
   href,
@@ -53,7 +53,7 @@ export function Nav() {
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-border bg-background/90 backdrop-blur-md">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
+      <nav className="mx-auto flex max-w-screen-2xl items-center justify-between gap-4 px-5 py-3">
         <Link
           to="/"
           className={`site-lockup transition-opacity duration-200 ${hideHomeWordmark ? "pointer-events-none opacity-0" : "opacity-100"}`}
@@ -65,13 +65,13 @@ export function Nav() {
           <span className="site-lockup-meta">{editionLabel}</span>
         </Link>
 
-        <div className="hidden items-center gap-6 lg:flex">
+        <div className="hidden shrink-0 items-center gap-5 xl:flex">
           {NAV_LINKS.map((l) => (
             <NavLink key={l.href} href={l.href} label={l.label} className={linkClass} />
           ))}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2 whitespace-nowrap">
           {workshopStatus.submissionsOpen ? (
             <a
               href={SITE.submissionUrl}
@@ -101,7 +101,7 @@ export function Nav() {
             onClick={() => setOpen((o) => !o)}
             aria-label="Toggle menu"
             aria-expanded={open}
-            className="grid h-9 w-9 place-items-center text-foreground transition-colors hover:text-alert lg:hidden"
+            className="grid h-9 w-9 place-items-center text-foreground transition-colors hover:text-alert xl:hidden"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -109,7 +109,7 @@ export function Nav() {
       </nav>
 
       {open && (
-        <div className="border-t-2 border-border bg-background lg:hidden">
+        <div className="border-t-2 border-border bg-background xl:hidden">
           <div className="mx-auto flex max-w-6xl flex-col px-5 py-3">
             <span className="pixel-label mb-2 text-muted-foreground">
               {CURRENT_EDITION.venue}

@@ -737,3 +737,26 @@
     mask-image: linear-gradient(to bottom, #000 0%, #000 28%, transparent 92%);
   }
 }
+
+.program-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.program-summary::-webkit-details-marker { display: none; }
+.program-toggle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--border);
+}
+.program-summary:is(:hover, :focus-visible) .program-toggle {
+  background: var(--ink);
+  color: var(--background);
+}
+.program-disclosure[open] .program-toggle svg { transform: rotate(180deg); }

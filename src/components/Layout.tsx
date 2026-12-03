@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { Nav } from "./Nav";
-import { NewsTicker } from "./NewsTicker";
 import { Footer } from "./Footer";
 import { WorkshopStatusProvider } from "@/components/WorkshopStatusProvider";
 
@@ -13,6 +12,8 @@ function ScrollManager() {
     if (hash) {
       const el = document.querySelector(hash);
       if (el) {
+        const disclosure = el.closest("details");
+        if (disclosure) disclosure.open = true;
         el.scrollIntoView({ behavior: "smooth" });
         return;
       }
@@ -33,7 +34,6 @@ export function Layout() {
         Skip to content
       </a>
       <ScrollManager />
-      <NewsTicker />
       <Nav />
       <main id="main">
         <Outlet />

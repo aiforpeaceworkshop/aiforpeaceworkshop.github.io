@@ -49,7 +49,7 @@ export type WorkshopStatus = {
   };
   navLabel: string;
   heroActionLabel: string;
-  heroActionHref: "#call" | "#accepted-talks";
+  heroActionHref: "#call" | "#schedule";
   callActionLabel: string;
   callNote: string;
   currentTimelineId: TimelineId | null;
@@ -134,8 +134,8 @@ export function getWorkshopStatus(now: Date = new Date()): WorkshopStatus {
         href: "/#accepted-talks",
       },
       navLabel: "Dec 12",
-      heroActionLabel: "View talks & posters",
-      heroActionHref: "#accepted-talks",
+      heroActionLabel: "View schedule",
+      heroActionHref: "#schedule",
       callActionLabel: "Submissions closed",
       callNote: "Decisions have been released. Talks and posters are available on this page.",
       currentTimelineId: "workshop",
@@ -153,8 +153,8 @@ export function getWorkshopStatus(now: Date = new Date()): WorkshopStatus {
         href: "/#top",
       },
       navLabel: "Workshop",
-      heroActionLabel: "View talks & posters",
-      heroActionHref: "#accepted-talks",
+      heroActionLabel: "View schedule",
+      heroActionHref: "#schedule",
       callActionLabel: "Submissions closed",
       callNote: "The workshop day is Saturday, December 12, 2026 in Paris.",
       currentTimelineId: "workshop",
@@ -171,8 +171,8 @@ export function getWorkshopStatus(now: Date = new Date()): WorkshopStatus {
       href: "/#about",
     },
     navLabel: "Past edition",
-    heroActionLabel: "View talks & posters",
-    heroActionHref: "#accepted-talks",
+    heroActionLabel: "View schedule",
+    heroActionHref: "#schedule",
     callActionLabel: "Submissions closed",
     callNote: "The submission period has ended.",
     currentTimelineId: null,

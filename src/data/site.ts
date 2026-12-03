@@ -41,6 +41,7 @@ export const FIRST_EDITION = {
 /* ---- Navigation -------------------------------------------- */
 
 export const NAV_LINKS = [
+  { label: "Schedule", href: "/#schedule" },
   { label: "About", href: "/#about" },
   { label: "Call", href: "/#call" },
   { label: "Speakers", href: "/#speakers" },

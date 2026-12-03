@@ -1,3 +1,4 @@
+import { Program } from "@/components/Program";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
 import { CallForPresentations } from "@/components/CallForPresentations";
@@ -10,6 +11,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Program />
       <About />
       <CallForPresentations />
       <Speakers />

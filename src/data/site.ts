@@ -115,12 +115,8 @@ export const ACCEPTED_TALKS: AcceptedTalk[] = [
   },
   {
     title: "Safeguarding Testimony Archives: An Ethical Impact Assessment Framework with Preliminary Red Team Validation.",
-    authors: "Nathan Heath (Syntony; The AIHL Project), Susan Nesbitt (The Cantellus Group), Jennifer Victoria Scurrell (University of Zurich), Broderick McDonald (The Alan Turing Institute; University of Oxford)",
+    authors: "Kara Schneider (Syntony, CISES, VUB), Nathan Heath (Syntony; The AIHL Project), Susan Nesbitt (The Cantellus Group), Jennifer Victoria Scurrell (University of Zurich), Broderick McDonald (The Alan Turing Institute; University of Oxford)",
     resource: { url: "https://indico.cern.ch/event/1721046/", label: "Talk page" },
-  },
-  {
-    title: "Who Maps the Crisis? Community-Governed AI for Peacebuilding and Disaster Response.",
-    authors: "Rebecca Firth (Humanitarian OpenStreetMap Team)",
   },
   {
     title: "Complex systems modelling for informing peace-building efforts.",

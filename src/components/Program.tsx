@@ -69,6 +69,7 @@ export function Program() {
               <span className="section-kicker block">Saturday, December 12, 2026</span>
               <span className="mt-2 block text-section section-title">Workshop schedule</span>
               <span className="mt-2 block font-mono text-sm font-normal text-muted-foreground">08:30–18:30 · Paris time (CET)</span>
+              <span className="mt-1 block text-sm font-normal text-muted-foreground">Talks in Room 243 · Palais des Congrès de Paris</span>
             </h2>
             <span className="program-toggle" aria-hidden="true"><ChevronDown size={20} /></span>
           </summary>

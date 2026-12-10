@@ -20,6 +20,9 @@ const titleClass = "mt-1 text-xl font-bold leading-tight";
 const creditClass = "mt-1 text-sm text-muted-foreground";
 
 function SlotContent({ slot }: { slot: ProgramSlot }) {
+  const moderatorCredit = slot.moderator && (
+    <p className={creditClass}>Moderated by <strong>{slot.moderator}</strong> · {affiliations.get(slot.moderator)}</p>
+  );
   if (slot.panelists) {
     return (
       <>
@@ -32,7 +35,7 @@ function SlotContent({ slot }: { slot: ProgramSlot }) {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm">Moderated by <strong>{slot.moderator}</strong> · {affiliations.get(slot.moderator!)}</p>
+        <div className="mt-4">{moderatorCredit}</div>
       </>
     );
   }
@@ -45,6 +48,7 @@ function SlotContent({ slot }: { slot: ProgramSlot }) {
       <p className={formatClass}>{slot.label}{slot.online && " · Online"}</p>
       <p className={titleClass}>{headline}</p>
       {slot.speaker && <p className={creditClass}>{affiliations.get(slot.speaker)}</p>}
+      {moderatorCredit}
       {slot.papers && (
         <ul className="mt-3 space-y-3 border-l border-line pl-4">
           {slot.papers.map(paper => (
